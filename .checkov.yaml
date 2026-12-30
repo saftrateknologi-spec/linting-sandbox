@@ -1,0 +1,3 @@
+external-checks-dir:
+  - ./scripts
+soft-fail: true
